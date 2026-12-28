@@ -5,6 +5,8 @@ The FinePix S8300 officially saves only JPG. Its firmware can also write the unt
 - an **SD card script** that turns 12-bit RAW on at power-up, with no firmware modification and no hidden menu;
 - a **converter** from the camera's headerless RAW files to DNG, for darktable and other RAW editors.
 
+Article in Bulgarian, with sample pictures: [12-битов RAW с Fujifilm FinePix S8300](https://gnnmobile.eu/finepix-s8300-raw/)
+
 Tested on one S8300 with firmware 1.03. The S8200, S8400 and S8500 have a similar hidden menu, but nothing here has been tested on them.
 
 > **Use at your own risk.** The camera functions are undocumented. Do not experiment with functions or hidden menu items that write to the camera's memory (`NAND`, `Cali`, `UpdateFW`, `UpdateVectorFont` / Load Vector Font, `Setup`, `Clamp`, erase/update main code). Owners have permanently damaged their cameras that way.
