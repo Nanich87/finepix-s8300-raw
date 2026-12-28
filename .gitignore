@@ -1,0 +1,6 @@
+__pycache__/
+*.RAW
+*.dng
+*.DNG
+*.xmp
+badpixels_s8300.txt

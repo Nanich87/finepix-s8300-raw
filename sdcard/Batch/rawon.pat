@@ -1,0 +1,3 @@
+10 FOREIGN Take12BitCCDRaw(1)
+20 END
+RUN
